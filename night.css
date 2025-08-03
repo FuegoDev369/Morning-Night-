@@ -1,0 +1,61 @@
+body{
+  background-image: url('https://i.supaimg.com/0e37f9a0-ef52-4950-a4ae-be9a1b6eab44.jpg');
+  background-size: cover;
+}
+#mainDiv{
+  display: grid;
+  grid-template: 1fr 1fr / 1fr;
+  justify-items: center;
+}
+a{
+  text-decoration: none;
+  border-left: 10px solid darkblue;
+  border-bottom: 5px solid darkblue;
+  position: absolute;
+   top: 5px;
+   right: 5px;
+  color: #FFFFFF;
+  font-weight: bold;
+}
+#form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 90px;
+}
+input, button{
+  background-color: darkblue;
+  border: 20px solid  darkblue;
+  font-family: Monospace;
+   box-shadow: 0 0 40px 10px gold;
+   font-weight: bold;
+   border-radius: 8px;
+}
+button{
+  margin-top: 8px;
+}
+.console {
+  margin-top: 50px;
+ display: inline;
+}
+
+.cursor {
+ display: inline-block;
+ width: 10px;
+ height: 24px;
+ background: #0f0;
+ margin-left: 2px;
+ animation: blink 1s step-start infinite;
+ vertical-align: bottom;
+}
+
+@keyframes blink {
+ 50% { opacity: 0; }
+}
+#typedText, #byeMessage{
+  color: #0f0;
+  font-family: monospace;
+  font-size: 28px;
+  padding: 2rem;
+  font-weight: 888;
+}

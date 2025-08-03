@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <title>GN</title>
+    <link rel="stylesheet" href="night.css">
+  </head>
+  <body>
+   <div id="anchor">
+     <a href="index.html">Switch to Morning🌅</a>
+   </div>
+   <div id="mainDiv">
+    <form>
+     <div id="form">
+       <input type="name" placeholder="Your precious name">
+       <button type="submit">Submit</button>
+     </div>
+    </form>
+    <div class="console">
+    <span id="typedText"></span><br>
+    <span id="byeMessage"></span>
+    <span class="cursor"></span>
+    </div>
+   </div>
+<script>
+  const input = document.querySelector("input");
+  const output = document.getElementById("typedText");
+  const button = document.querySelector("button");
+  const form = document.querySelector("form");
+  const sayBye = ()=> {
+   const byeMessageArea = document.getElementById("byeMessage");
+   byeMessageArea.textContent = `See You Tomorow 😴`;
+}
+  const grettingMessage = () => {
+    return output.textContent = `Good Night ${input.value}!`;
+  }
+
+  // ➕ Ajout ici : empêcher le rechargement automatique du formulaire
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();  // Empêche la page de se recharger
+    grettingMessage(); 
+    sayBye();
+    // Affiche le message
+  });
+</script>
+  </body>
+</html>
